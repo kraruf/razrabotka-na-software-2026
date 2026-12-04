@@ -1,0 +1,15 @@
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\SmartphoneShop\obj\Debug\net10.0\SmartphoneShop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\SmartphoneShop\obj\Debug\net10.0\SmartphoneShop.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\SmartphoneShop\obj\Debug\net10.0\SmartphoneShop.AssemblyInfo.cs
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\SmartphoneShop\obj\Debug\net10.0\SmartphoneShop.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\SmartphoneShop\bin\Debug\net10.0\SmartphoneShop.exe
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\SmartphoneShop\bin\Debug\net10.0\SmartphoneShop.deps.json
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\SmartphoneShop\bin\Debug\net10.0\SmartphoneShop.runtimeconfig.json
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\SmartphoneShop\bin\Debug\net10.0\SmartphoneShop.dll
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\SmartphoneShop\bin\Debug\net10.0\SmartphoneShop.pdb
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\SmartphoneShop\obj\Debug\net10.0\SmartphoneShop.dll
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\SmartphoneShop\obj\Debug\net10.0\refint\SmartphoneShop.dll
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\SmartphoneShop\obj\Debug\net10.0\SmartphoneShop.pdb
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\SmartphoneShop\obj\Debug\net10.0\SmartphoneShop.genruntimeconfig.cache
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\SmartphoneShop\obj\Debug\net10.0\ref\SmartphoneShop.dll
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\SmartphoneShop\obj\Debug\net10.0\Smartpho.6F7B8B76.Up2Date

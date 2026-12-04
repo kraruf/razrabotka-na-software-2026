@@ -1,0 +1,15 @@
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\Presents\bin\Debug\net10.0\Presents.exe
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\Presents\bin\Debug\net10.0\Presents.deps.json
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\Presents\bin\Debug\net10.0\Presents.runtimeconfig.json
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\Presents\bin\Debug\net10.0\Presents.dll
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\Presents\bin\Debug\net10.0\Presents.pdb
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\Presents\obj\Debug\net10.0\Presents.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\Presents\obj\Debug\net10.0\Presents.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\Presents\obj\Debug\net10.0\Presents.AssemblyInfo.cs
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\Presents\obj\Debug\net10.0\Presents.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\Presents\obj\Debug\net10.0\Presents.dll
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\Presents\obj\Debug\net10.0\refint\Presents.dll
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\Presents\obj\Debug\net10.0\Presents.pdb
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\Presents\obj\Debug\net10.0\Presents.genruntimeconfig.cache
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\Presents\obj\Debug\net10.0\ref\Presents.dll
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\Presents\obj\Debug\net10.0\Presents.csproj.Up2Date

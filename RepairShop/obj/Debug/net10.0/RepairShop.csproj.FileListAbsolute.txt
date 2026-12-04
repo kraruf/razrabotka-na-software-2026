@@ -1,0 +1,15 @@
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\RepairShop\bin\Debug\net10.0\RepairShop.exe
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\RepairShop\bin\Debug\net10.0\RepairShop.deps.json
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\RepairShop\bin\Debug\net10.0\RepairShop.runtimeconfig.json
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\RepairShop\bin\Debug\net10.0\RepairShop.dll
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\RepairShop\bin\Debug\net10.0\RepairShop.pdb
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\RepairShop\obj\Debug\net10.0\RepairShop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\RepairShop\obj\Debug\net10.0\RepairShop.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\RepairShop\obj\Debug\net10.0\RepairShop.AssemblyInfo.cs
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\RepairShop\obj\Debug\net10.0\RepairShop.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\RepairShop\obj\Debug\net10.0\RepairShop.dll
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\RepairShop\obj\Debug\net10.0\refint\RepairShop.dll
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\RepairShop\obj\Debug\net10.0\RepairShop.pdb
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\RepairShop\obj\Debug\net10.0\RepairShop.genruntimeconfig.cache
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\RepairShop\obj\Debug\net10.0\ref\RepairShop.dll
+C:\Users\User\Downloads\19.2-Unit-Testing-Advanced-Skeleton\RepairShop\obj\Debug\net10.0\RepairShop.csproj.Up2Date
